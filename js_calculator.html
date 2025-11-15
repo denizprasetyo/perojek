@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator JS</title>
+</head>
+<body>
+    <script>
+        // output ditampilin di halaman web karena menggunakan document.write();
+
+        var pertama = Number(prompt("masukan angka pertama"));
+        var operator = prompt("operator");
+        var kedua = Number(prompt("masukan angka kedua"));
+
+        function tambah() {
+            document.write(pertama + kedua);
+        }
+        function kurang() {
+            document.write(pertama - kedua);
+        }
+        function kali() {
+            document.write(pertama * kedua);
+        }
+        function bagi() {
+            document.write(pertama / kedua);
+        }
+
+        if (operator == "+") {
+            tambah();
+        }
+        if (operator == "-") {
+            kurang();
+        }
+        if (operator == "*") {
+            kali();
+        }
+        if (operator == "/") {
+            bagi();
+        }
+    </script>
+</body>
+</html>
